@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 alpha = 1.0
-beta = 0.04
+beta = 0.7
 delta = 0.1
 force = 1.0
 
@@ -17,7 +17,7 @@ w_right = np.sqrt(S + np.sqrt(inSqrt))
 plt.plot(w_left, Z, label='Left branch')
 plt.plot(w_right, Z, label='Right branch')
 
-plt.xlim(0, 2.5)
+plt.xlim(0, 10.5)
 plt.ylim(0, 15)
 plt.xlabel('Frequency (w)')
 plt.ylabel('Amplitude (z)')
